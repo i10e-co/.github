@@ -8,13 +8,13 @@
 </p>
 
 <p align="center">
-  <b>i10e</b> stands for <i>intelligence</i>: ten letters sit between the first <b>i</b> and the final <b>e</b>.
+  <i>intelligence</i>
 </p>
 
 <p align="center">
-  The holding company for open-source work, side projects, and the businesses that grow out of them.
+  Technology is human evolution. i10e builds towards a future that is absolutely fantastic.
 </p>
 
 <p align="center">
-  <a href="https://i10e.co">i10e.co</a> · I10E LLC · Seattle, WA
+  <a href="https://i10e.co">i10e.co</a> · Seattle, WA
 </p>
